@@ -1,2 +1,2 @@
 # student-management-system
-#a system to manage student record
+# a system to manage student record
