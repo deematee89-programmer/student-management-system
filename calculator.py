@@ -4,3 +4,4 @@ def add_numbers(num1, num2):
 
 result = add_numbers(15, 7)
 print(result)
+print("Calculator is ready!")
